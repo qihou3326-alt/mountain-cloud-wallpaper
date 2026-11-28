@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="morning">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>山间云海 · 动态壁纸</title>
+  <meta name="description" content="山间云海动态壁纸网页 — 纯前端动态背景，远山、云海、松树与晨光，支持清晨 / 傍晚 / 夜景配色切换。" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="scene" id="scene" aria-label="山间云海动态壁纸">
+    <canvas id="particles" aria-hidden="true"></canvas>
+
+    <div class="sky" aria-hidden="true"></div>
+    <div class="celestial" aria-hidden="true"><span class="sun"></span><span class="moon"></span></div>
+    <div class="stars" aria-hidden="true"></div>
+
+    <!-- 云海 -->
+    <div class="clouds" aria-hidden="true">
+      <img class="cloud cloud-1" src="assets/clouds.svg" alt="" />
+      <img class="cloud cloud-2" src="assets/clouds.svg" alt="" />
+      <img class="cloud cloud-3" src="assets/clouds.svg" alt="" />
+      <img class="cloud cloud-4" src="assets/clouds.svg" alt="" />
+      <div class="sea"></div>
+      <div class="sea sea-2"></div>
+    </div>
+
+    <!-- 远山 / 中山 / 近山 -->
+    <img class="layer peaks-far" src="assets/peaks.svg" alt="" aria-hidden="true" />
+    <img class="layer peaks-mid" src="assets/peaks.svg" alt="" aria-hidden="true" />
+    <img class="layer peaks-near" src="assets/peaks.svg" alt="" aria-hidden="true" />
+
+    <!-- 松树 -->
+    <div class="pines" aria-hidden="true">
+      <img class="pine pine-1" src="assets/pine.svg" alt="" />
+      <img class="pine pine-2" src="assets/pine.svg" alt="" />
+      <img class="pine pine-3" src="assets/pine.svg" alt="" />
+      <img class="pine pine-4" src="assets/pine.svg" alt="" />
+    </div>
+
+    <div class="mist" aria-hidden="true"></div>
+
+    <header class="panel">
+      <p class="eyebrow">MOUNTAIN · CLOUD SEA</p>
+      <h1>山间云海</h1>
+      <p class="subtitle">远山、云海、松树与晨光 —— 一个会呼吸的网页壁纸</p>
+
+      <div class="controls">
+        <div class="themes" role="group" aria-label="切换主题">
+          <button type="button" class="theme-btn is-active" data-theme="morning">☀️ 清晨</button>
+          <button type="button" class="theme-btn" data-theme="dusk">🌇 傍晚</button>
+          <button type="button" class="theme-btn" data-theme="night">🌙 夜景</button>
+        </div>
+        <button type="button" class="fullscreen-btn" id="fullscreenBtn">⛶ 全屏欣赏</button>
+      </div>
+
+      <p class="hint">移动鼠标可以轻轻晃动远山 · 喜欢的主题会自动记住 · 按 Esc 退出全屏</p>
+    </header>
+
+    <footer class="credit">纯前端 · 无需安装 · 双击页面也可切换全屏</footer>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 320">
+  <g fill="#1d3a2a">
+    <rect x="92" y="250" width="16" height="70"/>
+    <path d="M100 10 L155 110 L125 110 L170 190 L130 190 L180 270 L20 270 L70 190 L30 190 L75 110 L45 110 Z"/>
+  </g>
+  <g fill="#2e5a40" opacity="0.9">
+    <path d="M100 40 L132 105 L108 105 L142 165 L118 165 L152 230 L48 230 L82 165 L58 165 L92 105 L68 105 Z"/>
+  </g>
+</svg>
